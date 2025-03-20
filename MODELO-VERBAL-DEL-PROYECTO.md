@@ -31,7 +31,7 @@ La plataforma no solo facilita la compra y diseño de los vinilos, sino que tamb
 * **Revitalización del formato físico:** Conecta la nostalgia del vinilo con la música digital actual.
 * **Regalo ideal:** Opción perfecta para obsequios personalizados y exclusivos.
 * **Accesibilidad y conveniencia:** Permite a los usuarios diseñar y comprar desde cualquier lugar.
-* **Expansión del mercado musical: **Ofrece nuevas oportunidades tanto para artistas independientes como para coleccionistas.
+* **Expansión del mercado musical:** Ofrece nuevas oportunidades tanto para artistas independientes como para coleccionistas.
 
 Este proyecto busca fusionar la pasión por la música con la personalización, ofreciendo una experiencia única que rescata el valor del vinilo en la era digital.
 
